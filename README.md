@@ -12,7 +12,7 @@
 
 ⋆✴︎˚｡⋆ 
 
-;; im usually sitting with friends, but if im not busy, i usually would really like to talk! i would also roleplay but i havent in a really long time so i might be kind of awkward.. 
+;; please c+h but be warned i am one awkward mf. i like to talk im just bad at it 
 
 
 
@@ -25,7 +25,7 @@
 
 ── ⋆⋅☆⋅⋆ ──
 
-;; truthfully, i am into a lot of things! so please check out my strawpage to learn a lil more 
+;;  i am into a lot of things! so please check out my strawpage to learn a lil more 
 
 
 <p align="center">
