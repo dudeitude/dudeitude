@@ -3,6 +3,9 @@
  
 ;; hi im max (or damien) !
 - strictly no they/them pronouns on me pls
+- i will make u a pony for free and i will also trade ponies + art for stuff 
+
+
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=57uy7yjt4yfbo18tjhs15myl4&redirect=true">
