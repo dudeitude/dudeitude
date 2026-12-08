@@ -1,4 +1,4 @@
-## owl in a cage !
+## stand out !
 ꧁⎝ 𓆩༺✧༻𓆪 ⎠꧂
  
 ;; hi im max (or damien) !
