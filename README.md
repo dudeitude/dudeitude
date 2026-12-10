@@ -3,7 +3,7 @@
  
 ;; hi im max (or damien) !
 - strictly no they/them pronouns on me pls
-- i will make u a pony for free and i will also trade ponies + art for stuff 
+- i will make u a pony for free and i will also trade ponies + art
 
 
 
