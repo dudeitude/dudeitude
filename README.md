@@ -17,7 +17,7 @@
 
 ;; please c+h but be warned i am one awkward mf. i like to talk im just bad at it 
 
-@PonyTown-collective most recognized player 
+[@PonyTown-collective](https://github.com/PonyTown-collective) most recognized player 
 
 
 
